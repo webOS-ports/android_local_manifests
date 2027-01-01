@@ -12,4 +12,5 @@
   <remove-project name="platform/prebuilts/vndk/v34" />
   <remove-project name="LineageOS/android_packages_apps_TvSettings" />
   <remove-project name="LineageOS/android_system_sepolicy" />
+  <remove-project name="LineageOS/android_hardware_interfaces" />
 </manifest>
